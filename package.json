@@ -15,12 +15,13 @@
     "dev:server": "turbo -F server dev"
   },
   "dependencies": {
+    "@esbuild/darwin-arm64": "^0.27.1",
     "dotenv": "^17.2.2",
     "zod": "^4.1.11"
   },
   "devDependencies": {
-    "turbo": "^2.5.4",
-    "@types/node": "^22.13.11"
+    "@types/node": "^22.13.11",
+    "turbo": "^2.5.4"
   },
   "packageManager": "npm@11.5.1"
 }
