@@ -1,7 +1,7 @@
 services:
   - type: web
     name: my-better-t-app-api
-    env: node
+    runtime: node
     buildCommand: npm install && npm run build
     startCommand: npm run start
     envVars:
